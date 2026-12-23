@@ -1,2 +1,2 @@
-# MaaghaWon
-MaaghaWon — APEX-India Live Paper Terminal Redirect
+# MaghaWon
+MaghaWon — APEX-India Live Paper Terminal Redirect
